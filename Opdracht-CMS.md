@@ -1,4 +1,4 @@
-### Korte samenvatting Wordpress:
+## Korte samenvatting Wordpress:
 
 Voor mijn opdracht in verband met CMS ga ik Wordpress gebruiken. Wordpress is een CMS waarbij de gebruiker makkelijk websites kan maken en beheren. Zijn grootste troef is dat het open source is en gratis te gebruiken. Het heeft ook veel opties tot het toevoegen van plugins en andere randsoftware, waardoor er veel mogelijkheden zijn op vlak van persoonlijke voorkeur en eventuele functies die je zelf wilt. Wordpress gebruikt de klassieke editor, waarbij de gebruiker ook ziet wat hij typt. Recent wordt er ook meer gebruik gemaakt van een block editor, wat betekend dat de site is opgebouwd uit blokken die individueel aanpasbaar zijn.
 
@@ -18,7 +18,6 @@ De achterliggende programmeertalen bij Wordpress zijn voornamelijk PHP, wat gebr
 
 6) Microsoft: Misschien wel de bekendste van allemaal, de website van het grootste technologiebedrijf in de wereld.
 
-
-### Stappen die ik ondernomen heb voor het opzetten van de cms in Docker:
+## Stappen die ik ondernomen heb voor het opzetten van de cms in Docker:
 
 1) Container maken in docker voor Wordpress (https://hub.docker.com/_/wordpress)
