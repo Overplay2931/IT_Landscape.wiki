@@ -54,7 +54,13 @@ Docker is een open-source platform dat het mogelijk maakt om applicaties te verp
 
 1) `docker run`: Start een nieuwe container van een specifieke image.
 
+2) `docker build`: Bouwt een Docker-image vanaf een Dockerfile.
 
+3) `docker ps`: Toont een lijst van draaiende containers.
+
+4) `docker images`: Toont een lijst van alle Docker-images die lokaal beschikbaar zijn.
+
+Voor meer commando's kan je hier terecht: https://www.geeksforgeeks.org/docker-instruction-commands/, https://www.mygreatlearning.com/blog/top-essential-docker-commands/
 
 
 
