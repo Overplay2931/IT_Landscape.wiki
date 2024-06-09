@@ -20,4 +20,6 @@ De achterliggende programmeertalen bij Wordpress zijn voornamelijk PHP, wat gebr
 
 ## Stappen die ik ondernomen heb voor het opzetten van de cms in Docker:
 
-1) Container maken in docker voor Wordpress (https://hub.docker.com/_/wordpress)
+1) Een Wordpress container opzetten in Docker aan de hand van Docker Compose: 
+
+Bij deze stap zorgde ik er eerst voor dat ik een nieuwe map aanmaakte waarin ik het project zal opslagen, hiervoor gebruik ik het commando `mkdir wordpress` in Powershell. Ik doe dit persoonlijk in mijn map die ik voor IT Landscape lokaal op mijn pc heb staan. Hierna gebruik ik `cd wordpress` om te navigeren naar de juiste map.
