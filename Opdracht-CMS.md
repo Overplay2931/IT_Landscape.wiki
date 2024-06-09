@@ -28,28 +28,28 @@ Bij deze stap zorgde ik er eerst voor dat ik een nieuwe map aanmaakte waarin ik 
 
 Ik open mijn IDE (VS Code in mijn geval) en maak in de juiste map het bestand "docker-compose.yml" aan. Hier in staat het volgende:
 
-"version: "3" 
-services:
-  db:
-    image: mysql:5.7
-    restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: Admin
-      MYSQL_DATABASE: WordpressDB
-      MYSQL_USER: Robbe.Meys
-      MYSQL_PASSWORD: Admin
-  wordpress:
-    depends_on:
-      - db
-    image: wordpress:latest
-    restart: always
-      - "8000:80"
-    environment:
-      WORDPRESS_DB_HOST: db:3306
-      WORDPRESS_DB_USER: Robbe.Meys
-      WORDPRESS_DB_PASSWORD: Admin
-      WORDPRESS_DB_NAME: WordpressDB
-    volumes:
-      ["./:/var/www/html"]
-volumes:
-  mysql: {}"
+`version: "3" `
+`services:`
+  `db:`
+    `image: mysql:5.7`
+    `restart: always`
+    `environment:`
+      `MYSQL_ROOT_PASSWORD: Admin`
+      `MYSQL_DATABASE: WordpressDB`
+      `MYSQL_USER: Robbe.Meys`
+      `MYSQL_PASSWORD: Admin`
+  `wordpress:`
+    `depends_on:`
+      `- db`
+    `image: wordpress:latest`
+    `restart: always`
+      `- "8000:80"`
+    `environment:`
+      `WORDPRESS_DB_HOST: db:3306`
+      `WORDPRESS_DB_USER: Robbe.Meys`
+      `WORDPRESS_DB_PASSWORD: Admin`
+      `WORDPRESS_DB_NAME: WordpressDB`
+    `volumes:`
+      `["./:/var/www/html"]`
+`volumes:`
+  `mysql: {}`
