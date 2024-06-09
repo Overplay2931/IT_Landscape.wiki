@@ -24,11 +24,11 @@ De achterliggende programmeertalen bij Wordpress zijn voornamelijk PHP, wat gebr
 
 Bij deze stap zorgde ik er eerst voor dat ik een nieuwe map aanmaakte waarin ik het project zal opslagen, hiervoor gebruik ik het commando `mkdir wordpress` in Powershell. Ik doe dit persoonlijk in mijn map die ik voor IT Landscape lokaal op mijn pc heb staan. Hierna gebruik ik `cd wordpress` om te navigeren naar de juiste map.
 
-2) De volgende stap is het aanmaken van een docker compose:
+### 2) De volgende stap is het aanmaken van een docker compose:
 
 Ik open mijn IDE (VS Code in mijn geval) en maak in de juiste map het bestand "docker-compose.yml" aan. Hier in staat het volgende:
 
-`version: "3" 
+"version: "3" 
 services:
   db:
     image: mysql:5.7
@@ -52,4 +52,4 @@ services:
     volumes:
       ["./:/var/www/html"]
 volumes:
-  mysql: {}`
+  mysql: {}"
