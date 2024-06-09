@@ -19,3 +19,24 @@ Docker is een open-source platform dat het mogelijk maakt om applicaties te verp
 3) **Dockerfile**: Een tekstbestand met instructies om een Docker-image te bouwen.
 
 4) **Docker Hub**: Een publieke repository waar Docker-images kunnen worden gedeeld en gedownload.
+
+## Installatie-instructies:
+
+### Windows: 
+
+1) Download Docker Desktop voor Windows van de officiële website (https://www.docker.com/products/docker-desktop/).
+
+2) Voer het installatieprogramma uit en volg de instructies op het scherm.
+
+3) Na de installatie, start Docker Desktop en meld je aan met je Docker ID.
+
+### MacOS:
+
+1) Download Docker Desktop voor macOS van de officiële website.
+
+2) Open het gedownloade .dmg-bestand en sleep het Docker-icoon naar de map "Applications".
+
+3) Start Docker vanuit de map "Applications" en meld je aan met je Docker ID.
+
+
+
