@@ -62,5 +62,18 @@ Docker is een open-source platform dat het mogelijk maakt om applicaties te verp
 
 Voor meer commando's kan je hier terecht: https://www.geeksforgeeks.org/docker-instruction-commands/, https://www.mygreatlearning.com/blog/top-essential-docker-commands/
 
+## Docker compose
+
+**Wat is Docker compose?**: Docker Compose is een tool voor het definiëren en beheren van multi-container Docker applicaties. Met een enkel YAML-bestand (docker-compose.yml) kun je de configuratie en opstartprocedure van alle containers in je applicatie beschrijven.
+
+## Dockerfile
+
+**Wat is een Dockerfile?**: Een Dockerfile is een tekstbestand met een reeks instructies om een Docker-image te bouwen. Elke instructie in een Dockerfile voegt een laag toe aan de image, wat resulteert in een gelaagde structuur.
+
+
+ 
+
+
+
 
 
