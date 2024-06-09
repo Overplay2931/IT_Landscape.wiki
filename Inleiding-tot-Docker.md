@@ -38,5 +38,16 @@ Docker is een open-source platform dat het mogelijk maakt om applicaties te verp
 
 3) Start Docker vanuit de map "Applications" en meld je aan met je Docker ID.
 
+### Hulpbronnen voor als er zich problemen zouden voordoen:
+
+1) https://docs.docker.com/get-docker/
+
+2) https://docs.docker.com/support/
+
+3) https://forums.docker.com/
+
+4) https://gist.github.com/bradtraversy/89fad226dc058a41b596d586022a9bd3
+
+5) https://communityinviter.com/apps/dockercommunity/docker-community
 
 
