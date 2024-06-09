@@ -50,4 +50,11 @@ Docker is een open-source platform dat het mogelijk maakt om applicaties te verp
 
 5) https://communityinviter.com/apps/dockercommunity/docker-community
 
+## Basiscommando's
+
+1) `docker run`: Start een nieuwe container van een specifieke image.
+
+
+
+
 
