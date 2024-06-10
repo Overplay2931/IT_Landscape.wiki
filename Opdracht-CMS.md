@@ -54,15 +54,15 @@ services:
 volumes:
   mysql: {}`
 
-3) Voer het commando `docker compose up -d` in PowerShell uit.
+### 3) Voer het commando `docker compose up -d` in PowerShell uit.
 
-4) Eens de container opgezet is, navigeer je naar http://localhost:8000/. Hier zal je Wordpress verder kunnen opzetten.
+### 4) Eens de container opgezet is, navigeer je naar http://localhost:8000/. Hier zal je Wordpress verder kunnen opzetten.
 
-5) Kies een taal voor de installatie
+### 5) Kies een taal voor de installatie
 
-6) Vul de nodige informatie in en druk op "Install Wordpress"
+### 6) Vul de nodige informatie in en druk op "Install Wordpress"
 
-7) Log in op het inlogscherm met de eerder ingegeven gegevens.
+### 7) Log in op het inlogscherm met de eerder ingegeven gegevens.
 
 **Links voor extra hulp**:
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, 
