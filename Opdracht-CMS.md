@@ -85,3 +85,7 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 2) Als tweede heb ik 2 tekstblokken toegevoegd, eentje met persoonlijke informatie over mij en de andere is een kleine, korte samenvatting van wie ik ben.
 
 <img width="959" alt="Screenshot 2024-06-10 024642" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/ae1817f0-a36e-459e-8a05-a2d36e9f5224">
+
+3) Als derde heb ik 2 blokken tekst toegevoegd, één over mijn werkervaring en één over mijn genoten opleidingen
+
+<img width="959" alt="Screenshot 2024-06-10 030701" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/50b6e912-1e1f-4a1e-8c47-0279c3137e3d">
