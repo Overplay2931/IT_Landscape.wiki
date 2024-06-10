@@ -82,3 +82,6 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 
 <img width="959" alt="Screenshot 2024-06-10 023607" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/4a141139-1fdc-414c-9ffb-115405affaa7">
 
+2) Als tweede heb ik 2 tekstblokken toegevoegd, eentje met persoonlijke informatie over mij en de andere is een kleine, korte samenvatting van wie ik ben.
+
+<img width="959" alt="Screenshot 2024-06-10 024642" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/ae1817f0-a36e-459e-8a05-a2d36e9f5224">
