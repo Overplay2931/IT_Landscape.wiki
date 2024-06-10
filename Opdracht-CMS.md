@@ -56,4 +56,8 @@ volumes:
 
 Hierna run ik het commando `docker compose up -d` in PowerShell.
 
-Links voor extra hulp: https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, https://wpengine.com/resources/containers-clusters-wordpress/, https://www.youtube.com/watch?v=pYhLEV-sRpY, https://www.youtube.com/watch?v=gEceSAJI_3s
+**Links voor extra hulp**:
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, 
+https://wpengine.com/resources/containers-clusters-wordpress/, 
+https://www.youtube.com/watch?v=pYhLEV-sRpY, 
+https://www.youtube.com/watch?v=gEceSAJI_3s
