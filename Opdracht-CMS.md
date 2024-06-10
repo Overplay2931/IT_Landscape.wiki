@@ -79,3 +79,5 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 ### Hoe ben ik te werk gegaan?
 
 1) Ik voeg als bovenschrift mijn naam toe en een foto van mezelf
+
+<img width="956" alt="Screenshot 2024-06-10 023149" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/1cfe1046-bc58-4c01-b895-0fff430d57c7">
