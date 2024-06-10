@@ -89,3 +89,11 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 3) Als derde heb ik 2 blokken tekst toegevoegd, één over mijn werkervaring en één over mijn genoten opleidingen
 
 <img width="959" alt="Screenshot 2024-06-10 030701" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/50b6e912-1e1f-4a1e-8c47-0279c3137e3d">
+
+4) Als vierde heb ik een blok met al mijn vaardigheden toegevoegd
+
+<img width="955" alt="Screenshot 2024-06-10 035115" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/04017264-fec8-42f8-8d3c-752e04edd706">
+
+5) Als vijfde en laatste heb ik een blok toegevoegd waarin mijn taalvaardigheid besproken wordt.
+ 
+<img width="956" alt="Screenshot 2024-06-10 035137" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/bac55e00-5cc5-4215-8703-6f46462a5c22">
