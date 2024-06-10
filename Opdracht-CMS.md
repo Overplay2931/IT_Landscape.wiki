@@ -6,25 +6,25 @@ De achterliggende programmeertalen bij Wordpress zijn voornamelijk PHP, wat gebr
 
 **Bekende websites die WordPress gebruiken zijn onder andere**:
 
-1) The New Yorker: Een bekende tijdschriftensite die WordPress gebruikt voor hun online publicaties.
+1. The New Yorker: Een bekende tijdschriftensite die WordPress gebruikt voor hun online publicaties.
 
-2) BBC America: De website van de Amerikaanse tak van de British Broadcasting Corporation.
+2. BBC America: De website van de Amerikaanse tak van de British Broadcasting Corporation.
 
-3) TechCrunch: Een toonaangevende technologie-nieuwswebsite.
+3. TechCrunch: Een toonaangevende technologie-nieuwswebsite.
 
-4) The Walt Disney Company: De officiële bedrijfswebsite van Disney.
+4. The Walt Disney Company: De officiële bedrijfswebsite van Disney.
 
-5) Sony Music: De website van Sony's muziekdivisie.
+5. Sony Music: De website van Sony's muziekdivisie.
 
-6) Microsoft: Misschien wel de bekendste van allemaal, de website van het grootste technologiebedrijf in de wereld.
+6. Microsoft: Misschien wel de bekendste van allemaal, de website van het grootste technologiebedrijf in de wereld.
 
 ## Stappen die ik ondernomen heb voor het opzetten van de cms in Docker:
 
-### 1) Een Wordpress container opzetten in Docker aan de hand van Docker Compose: 
+### 1. Een Wordpress container opzetten in Docker aan de hand van Docker Compose: 
 
 Bij deze stap zorgde ik er eerst voor dat ik een nieuwe map aanmaakte waarin ik het project zal opslagen, hiervoor gebruik ik het commando `mkdir wordpress` in Powershell. Ik doe dit persoonlijk in mijn map die ik voor IT Landscape lokaal op mijn pc heb staan. Hierna gebruik ik `cd wordpress` om te navigeren naar de juiste map.
 
-### 2) De volgende stap is het aanmaken en runnen van een docker compose:
+### 2. De volgende stap is het aanmaken en runnen van een docker compose:
 
 Ik open mijn IDE (VS Code in mijn geval) en maak in de juiste map het bestand "docker-compose.yml" aan. Hier in staat het volgende:
 
@@ -54,21 +54,21 @@ services:
 volumes:
   mysql: {}`
 
-### 3) Voer het commando `docker compose up -d` in PowerShell uit.
+### 3. Voer het commando `docker compose up -d` in PowerShell uit.
 
-### 4) Eens de container opgezet is, navigeer je naar http://localhost:8000/. Hier zal je Wordpress verder kunnen opzetten.
+### 4. Eens de container opgezet is, navigeer je naar http://localhost:8000/. Hier zal je Wordpress verder kunnen opzetten.
 
-### 5) Kies een taal voor de installatie
+### 5. Kies een taal voor de installatie
 
 <img width="952" alt="Screenshot 2024-06-10 021454" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/924c56c9-08dd-446b-acc9-e89ebb6d2712">
 
-### 6) Vul de nodige informatie in en druk op "Install Wordpress"
+### 6. Vul de nodige informatie in en druk op "Install Wordpress"
 
 <img width="547" alt="Screenshot 2024-06-10 022046" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/402014ef-afff-46b2-907b-791cb6ef9625">
 
-### 7) Log in op het inlogscherm met de eerder ingegeven gegevens. De installatie is voltooid!
+### 7. Log in op het inlogscherm met de eerder ingegeven gegevens. De installatie is voltooid!
 
-### 8) Links voor extra hulp indien nodig:
+### 8. Links voor extra hulp indien nodig:
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, 
 https://wpengine.com/resources/containers-clusters-wordpress/, 
 https://www.youtube.com/watch?v=pYhLEV-sRpY, 
@@ -78,23 +78,23 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 
 ### Hoe ben ik te werk gegaan?
 
-**1) Ik voeg als bovenschrift mijn naam toe en een foto van mezelf**
+**1. Ik voeg als bovenschrift mijn naam toe en een foto van mezelf**
 
 <img width="959" alt="Screenshot 2024-06-10 023607" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/4a141139-1fdc-414c-9ffb-115405affaa7">
 
-**2) Als tweede heb ik 2 tekstblokken toegevoegd, eentje met persoonlijke informatie over mij en de andere is een kleine, korte samenvatting van wie ik ben.**
+**2. Als tweede heb ik 2 tekstblokken toegevoegd, eentje met persoonlijke informatie over mij en de andere is een kleine, korte samenvatting van wie ik ben.**
 
 <img width="959" alt="Screenshot 2024-06-10 024642" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/ae1817f0-a36e-459e-8a05-a2d36e9f5224">
 
-**3) Als derde heb ik 2 blokken tekst toegevoegd, één over mijn werkervaring en één over mijn genoten opleidingen**
+**3. Als derde heb ik 2 blokken tekst toegevoegd, één over mijn werkervaring en één over mijn genoten opleidingen**
 
 <img width="959" alt="Screenshot 2024-06-10 030701" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/50b6e912-1e1f-4a1e-8c47-0279c3137e3d">
 
-**4) Als vierde heb ik een blok met al mijn vaardigheden toegevoegd**
+**4. Als vierde heb ik een blok met al mijn vaardigheden toegevoegd**
 
 <img width="955" alt="Screenshot 2024-06-10 035115" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/04017264-fec8-42f8-8d3c-752e04edd706">
 
-**5) Als vijfde en laatste heb ik een blok toegevoegd waarin mijn taalvaardigheid besproken wordt**
+**5. Als vijfde en laatste heb ik een blok toegevoegd waarin mijn taalvaardigheid besproken wordt**
  
 <img width="956" alt="Screenshot 2024-06-10 035137" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/bac55e00-5cc5-4215-8703-6f46462a5c22">
 
