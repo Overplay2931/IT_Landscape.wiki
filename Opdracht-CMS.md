@@ -99,3 +99,10 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 <img width="956" alt="Screenshot 2024-06-10 035137" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/bac55e00-5cc5-4215-8703-6f46462a5c22">
 
 ### Complete CV op website:
+
+<img width="736" alt="Screenshot 2024-06-10 035639" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/8dc097e2-bb31-4b54-b97b-388a2cd4a5ae">
+<img width="728" alt="Screenshot 2024-06-10 035806" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/a618b2ea-1528-4fb4-a1ef-4cad40e0258b">
+<img width="730" alt="Screenshot 2024-06-10 035847" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/696ea933-7663-442f-ae3c-dba384416d08">
+<img width="733" alt="Screenshot 2024-06-10 035926" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/fe2d9d9d-fe57-482c-b2d3-8582d617e716">
+<img width="734" alt="Screenshot 2024-06-10 040020" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/a9850127-c539-4074-9ce1-f053c9dae627">
+<img width="722" alt="Screenshot 2024-06-10 040122" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/920d8c3e-692e-4660-8a9a-a91213df4dc6">
