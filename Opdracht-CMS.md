@@ -97,3 +97,5 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 **5) Als vijfde en laatste heb ik een blok toegevoegd waarin mijn taalvaardigheid besproken wordt**
  
 <img width="956" alt="Screenshot 2024-06-10 035137" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/bac55e00-5cc5-4215-8703-6f46462a5c22">
+
+### Complete CV op website:
