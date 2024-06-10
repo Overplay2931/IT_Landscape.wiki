@@ -73,3 +73,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-d
 https://wpengine.com/resources/containers-clusters-wordpress/, 
 https://www.youtube.com/watch?v=pYhLEV-sRpY, 
 https://www.youtube.com/watch?v=gEceSAJI_3s
+
+## Mijn CV-pagina:
+
+### Hoe ben ik te werk gegaan?
