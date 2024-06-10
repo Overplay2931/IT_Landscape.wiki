@@ -8,4 +8,4 @@
 
 <img width="545" alt="Screenshot 2024-06-10 041940" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/c92197da-c47a-49b1-b687-800616ca73b9">
 
-3) Optioneel: gebruik het commando
+3) Optioneel: gebruik het commando `docker ps` om na te gaan of de container werkt
