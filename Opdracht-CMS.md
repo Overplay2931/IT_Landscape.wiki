@@ -60,7 +60,11 @@ volumes:
 
 ### 5) Kies een taal voor de installatie
 
+<img width="952" alt="Screenshot 2024-06-10 021454" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/924c56c9-08dd-446b-acc9-e89ebb6d2712">
+
 ### 6) Vul de nodige informatie in en druk op "Install Wordpress"
+
+<img width="547" alt="Screenshot 2024-06-10 022046" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/402014ef-afff-46b2-907b-791cb6ef9625">
 
 ### 7) Log in op het inlogscherm met de eerder ingegeven gegevens.
 
