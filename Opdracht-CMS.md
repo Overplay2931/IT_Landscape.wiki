@@ -54,7 +54,9 @@ services:
 volumes:
   mysql: {}`
 
-Hierna run ik het commando `docker compose up -d` in PowerShell.
+3) Voer het commando `docker compose up -d` in PowerShell uit.
+
+4) Eens de container opgezet is, navigeer je naar 
 
 **Links voor extra hulp**:
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, 
