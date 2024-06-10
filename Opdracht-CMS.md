@@ -66,9 +66,9 @@ volumes:
 
 <img width="547" alt="Screenshot 2024-06-10 022046" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/402014ef-afff-46b2-907b-791cb6ef9625">
 
-### 7) Log in op het inlogscherm met de eerder ingegeven gegevens.
+### 7) Log in op het inlogscherm met de eerder ingegeven gegevens. De installatie is voltooid!
 
-**Links voor extra hulp**:
+### 8) Links voor extra hulp indien nodig:
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose, 
 https://wpengine.com/resources/containers-clusters-wordpress/, 
 https://www.youtube.com/watch?v=pYhLEV-sRpY, 
