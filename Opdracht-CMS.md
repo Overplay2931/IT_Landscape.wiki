@@ -77,3 +77,5 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 ## Mijn CV-pagina:
 
 ### Hoe ben ik te werk gegaan?
+
+1) Ik voeg als bovenschrift mijn naam toe en een foto van mezelf
