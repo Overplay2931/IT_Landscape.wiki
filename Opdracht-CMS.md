@@ -80,4 +80,5 @@ https://www.youtube.com/watch?v=gEceSAJI_3s
 
 1) Ik voeg als bovenschrift mijn naam toe en een foto van mezelf
 
-<img width="956" alt="Screenshot 2024-06-10 023149" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/1cfe1046-bc58-4c01-b895-0fff430d57c7">
+<img width="959" alt="Screenshot 2024-06-10 023607" src="https://github.com/Overplay2931/IT_Landscape/assets/153774819/4a141139-1fdc-414c-9ffb-115405affaa7">
+
